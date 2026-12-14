@@ -1,3 +1,3 @@
 # Casaok
 
-Rete Artigiani — reteartigianimo@gmail.com
+Coccoli Rete Artigiani — reteartigianimo@gmail.com
